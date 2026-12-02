@@ -118,11 +118,19 @@ The SQL queries include comments and explanations to make the analysis easier to
 
 ### Reporting Period
 
-The full prepared dataset contains 6,115,918 records, including 268 rides from August 2025.
+**Note on Report Figures**
 
-The main analysis covers **1 September 2025 to 31 August 2026**, excluding those 268 rides.
+The final report (`REPORT/CYCLISTIC.docx`) uses the full prepared dataset of 6,115,918 rides, which includes 268 rides from August 2025. This README uses only the reporting period (1 September 2025 to 31 August 2026), covering 6,115,650 rides.
 
-Therefore, the reporting-period total is **6,115,650 rides**.
+As a result, some figures differ slightly:
+
+- Annual member rides: 3,955,534 in this README versus 3,955,574 in the report.
+- Casual rides: 2,160,116 in this README versus 2,160,344 in the report.
+- Average casual ride duration: 20.66 minutes in this README versus 20.70 minutes in the report.
+
+These differences arise from the 268 August 2025 rides included in the full dataset but excluded from the reporting-period analysis.
+
+The report also mentions spring in its seasonal recommendation. However, the monthly analysis identifies July and August as the peak months for casual and annual member rides, respectively. Therefore, this README recommends summer campaigns.
 
 ## 7. Key Findings
 
