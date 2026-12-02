@@ -166,6 +166,12 @@ Electric bikes are the most-used bike type for both groups. Casual riders show a
 - Most popular casual starting station: Navy Pier (51,740 rides).
 - Most popular member starting station: Canal St & Madison St (23,179 rides).
 
+### 7.7 Hourly and Daily Ride Patterns
+
+Both casual riders and annual members recorded their highest ride volume around 5:00 PM. Annual members also showed a morning peak around 8:00 AM.
+
+Casual rides were more concentrated on weekends, especially Saturday, while member rides were more evenly distributed across the week and stronger on weekdays.
+
 ## 8. Power BI Dashboard
 
 An interactive Power BI dashboard was created to present the analysis findings.
