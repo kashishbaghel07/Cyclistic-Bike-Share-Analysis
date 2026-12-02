@@ -145,21 +145,21 @@ Casual riders take longer rides on average than annual members.
 
 ### 7.3 Weekday and Weekend Usage
 
-- Casual riders have a higher weekend ride share of 37.26%.
-- Annual members have a weekend ride share of 23.34%.
-- Casual riders have a larger share of weekend rides than annual members.
+Casual riders take 37.26% of their rides at weekends, compared with 23.34% for annual members. This suggests casual riders use the bikes more for leisure, while members ride more on weekdays. The data does not confirm why riders choose each pattern.
 
 ### 7.4 Monthly Trends
 
 - Casual rider activity peaks in July.
 - Annual member activity peaks in August.
+- Casual riders show a stronger summer concentration than members, which makes summer the best period to test membership campaigns.
 
 ### 7.5 Bike-Type Preference
 
-Electric bikes are the most-used bike type for both rider groups.
+Electric bikes are the most-used bike type for both groups. Casual riders show a slightly higher electric-bike share, but the gap is small.
 
 - Casual riders: 73.60% electric-bike share.
 - Annual members: 68.06% electric-bike share.
+
 
 ### 7.6 Popular Starting Stations
 
@@ -190,7 +190,7 @@ The dashboard includes slicers to explore the data by rider type, month and bike
 ## 9. Business Recommendations
 
 1. **Weekend Membership Campaigns:** Test membership promotions targeting casual riders during weekends.
-2. **Seasonal Campaigns:** Run membership campaigns during higher-activity months, especially spring and summer.
+2. **Seasonal Campaigns:** Run membership campaigns during the summer months, when casual rider activity peaks (July).
 3. **Station-Based Marketing:** Explore opportunities at stations with high casual rider activity, such as Navy Pier.
 4. **Repeat Usage Analysis:** Study repeat casual usage if suitable privacy-safe data becomes available.
 5. **Measure Campaign Results:** Compare actual membership conversions before deciding which strategies are effective.
